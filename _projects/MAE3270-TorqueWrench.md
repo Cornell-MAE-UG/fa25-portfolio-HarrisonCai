@@ -91,7 +91,7 @@ Ti-6Al-4V ELI (extra-low interstitial) is a ductile titanium alloy with high yie
 
 ### CAD model
 
-![CAD model, overall length]({{ site.baseurl }}/assets/images/cad-overall.png)
+![CAD model, overall length]({{ '/assets/images/cad-overall.png' | relative_url }})
 *CAD model in Autodesk Fusion: 19 in overall length.*
 
 ![CAD model, drive detail]({{ site.baseurl }}/assets/images/cad-drive-detail.png)
