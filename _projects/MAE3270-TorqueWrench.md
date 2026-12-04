@@ -50,13 +50,13 @@ The design we were given was M42 steel with h = 0.45 in, b = 0.50 in and L = 16 
 
 The baseline fails both the deflection requirement and the crack-growth requirement.
 
-![Baseline total deformation]({{ site.baseurl }}/assets/images/baseline-deflection.png)
+![Baseline total deformation](/assets/images/baseline-deflection.png)
 *Baseline FEA: total deformation (max 0.467 in at the load point).*
 
-![Baseline normal stress]({{ site.baseurl }}/assets/images/baseline-stress.png)
+![Baseline normal stress](/assets/images/baseline-stress.png)
 *Baseline FEA: normal stress along the handle axis.*
 
-![Baseline stress probes near the drive]({{ site.baseurl }}/assets/images/baseline-stress-probes.png)
+![Baseline stress probes near the drive](/assets/images/baseline-stress-probes.png)
 *Close-up of the drive–handle junction with stress probes.*
 
 ### Comparing hand calculations and FEA
@@ -91,15 +91,15 @@ Ti-6Al-4V ELI (extra-low interstitial) is a ductile titanium alloy with high yie
 
 ### CAD model
 
-![CAD model, overall length]({{ site.baseurl }}/assets/images/cad-overall.png)
+![CAD model, overall length](/assets/images/cad-overall.png)
 *CAD model in Autodesk Fusion: 19 in overall length.*
 
-![CAD model, drive detail]({{ site.baseurl }}/assets/images/cad-drive-detail.png)
+![CAD model, drive detail](/assets/images/cad-drive-detail.png)
 *Drive and handle cross-section dimensions (in).*
 
 ### FEA setup
 
-![Loads and boundary conditions]({{ site.baseurl }}/assets/images/fem-loads-bcs.png)
+![Loads and boundary conditions](/assets/images/fem-loads-bcs.png)
 *Loads and boundary conditions.*
 
 The drive was split so that its top portion could be isolated, and the displacement of its four upper side faces was set to zero to model the clamped square drive. A lateral force was applied at the free end of the handle to produce the rated 600 in-lbf torque at the drive.
@@ -117,13 +117,13 @@ The drive was split so that its top portion could be isolated, and the displacem
 
 Compared with the baseline, the deflection more than doubled (0.42 → 1.13 in by FEA), the crack-growth safety factor rose from 1.06 to 5.86, and the wrench got about 38% lighter.
 
-![Design normal stress]({{ site.baseurl }}/assets/images/design-stress.png)
+![Design normal stress](/assets/images/design-stress.png)
 *FEA: normal stress along the handle axis.*
 
-![Design stress probes near the drive]({{ site.baseurl }}/assets/images/design-stress-probes.png)
+![Design stress probes near the drive](/assets/images/design-stress-probes.png)
 *Close-up of the drive–handle junction with stress probes (peak ~44.6 ksi).*
 
-![Design total deformation]({{ site.baseurl }}/assets/images/design-deflection.png)
+![Design total deformation](/assets/images/design-deflection.png)
 *FEA: total deformation (1.127 in at the load point).*
 
 ### Weight, cost and sustainability
