@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Fluids Device Dissection
-description: skeleton
+description: FMD
 image: /assets/images/weedwacker.png
 ---
 [![Fluids Teardown Video](https://img.youtube.com/vi/3q1dWjUJObY/maxresdefault.jpg)](https://www.youtube.com/watch?v=3q1dWjUJObY)
